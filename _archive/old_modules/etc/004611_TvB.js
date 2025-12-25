@@ -1,0 +1,4 @@
+function TvB(A) {
+    if (A === "adfs") return "oauth2/token";
+    else return "oauth2/v2.0/token"
+}

@@ -1,0 +1,3 @@
+function XT() {
+    wfA = null
+}

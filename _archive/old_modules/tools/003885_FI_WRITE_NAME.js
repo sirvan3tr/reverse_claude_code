@@ -1,0 +1,2 @@
+var FI = "Write",
+    vzB;

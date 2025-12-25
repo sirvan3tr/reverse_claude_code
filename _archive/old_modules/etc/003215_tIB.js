@@ -1,0 +1,1 @@
+var tIB, eIB, ltA;

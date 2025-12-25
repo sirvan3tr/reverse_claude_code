@@ -1,0 +1,1 @@
+var BWB, GWB, ntA;

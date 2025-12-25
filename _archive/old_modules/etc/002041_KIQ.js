@@ -1,0 +1,3 @@
+function KIQ() {
+    return null
+}

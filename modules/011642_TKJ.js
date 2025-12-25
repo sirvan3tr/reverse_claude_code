@@ -1,0 +1,1 @@
+var TKJ, KD1;

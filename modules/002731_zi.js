@@ -1,0 +1,1 @@
+var zi, vsQ, ksQ;

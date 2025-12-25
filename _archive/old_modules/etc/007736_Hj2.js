@@ -1,0 +1,29 @@
+async function Hj2(A, Q) {
+    try {
+        let B = d6()?.accessToken;
+        if (!B) return k("checkGithubAppInstalled: No access token found, assuming app not installed"), !1;
+        let G = await By();
+        if (!G) return k("checkGithubAppInstalled: No org UUID found, assuming app not installed"), !1;
+        let Z = `${D9().BASE_API_URL}/api/oauth/organizations/${G}/code/repos/${A}/${Q}`,
+            Y = {
+                ..._V(B),
+                "x-organization-uuid": G
+            };
+        k(`Checking GitHub app installation for ${A}/${Q}`);
+        let J = await SQ.get(Z, {
+            headers: Y,
+            timeout: 15000
+        });
+        if (J.status === 200 && J.data.status) {
+            let X = J.data.status.app_installed;
+            return k(`GitHub app ${X?"is":"is not"} installed on ${A}/${Q}`), X
+        }
+        return k(`checkGithubAppInstalled: Unexpected response status ${J.status}`), !1
+    } catch (B) {
+        if (SQ.isAxiosError(B)) {
+            let G = B.response?.status;
+            if (G && G >= 400 && G < 500) return k(`checkGithubAppInstalled: Got ${G} error, app likely not installed on ${A}/${Q}`), !1
+        }
+        return k(`checkGithubAppInstalled error: ${B instanceof Error?B.message:String(B)}`), !1
+    }
+}

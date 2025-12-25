@@ -1,0 +1,10 @@
+var ns0 = "\\ud800-\\udfff",
+    Ls9 = "\\u0300-\\u036f",
+    Os9 = "\\ufe20-\\ufe2f",
+    Ms9 = "\\u20d0-\\u20ff",
+    Rs9, _s9 = "\\ufe0e\\ufe0f",
+    js9, UU1, wU1 = "\\ud83c[\\udffb-\\udfff]",
+    Ts9, as0, os0 = "(?:\\ud83c[\\udde6-\\uddff]){2}",
+    rs0 = "[\\ud800-\\udbff][\\udc00-\\udfff]",
+    Ps9 = "\\u200d",
+    ss0, ts0, Ss9, xs9, ys9, vs9, es0;

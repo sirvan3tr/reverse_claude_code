@@ -1,0 +1,1 @@
+var AWB, QWB, itA;

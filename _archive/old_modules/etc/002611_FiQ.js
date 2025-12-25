@@ -1,0 +1,5 @@
+function FiQ() {
+    return {
+        ...WiQ
+    }
+}

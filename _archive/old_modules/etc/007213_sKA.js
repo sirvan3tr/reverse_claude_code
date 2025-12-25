@@ -1,0 +1,35 @@
+var sKA = O(() => {
+    K5();
+    dE();
+    c1();
+    cY();
+    Q0();
+    V2();
+    e2();
+    ko = W0(async () => {
+        try {
+            let A = aY();
+            if (A.error) return k(`Failed to get auth headers: ${A.error}`), null;
+            let Q = await SQ.get(`${D9().BASE_API_URL}/api/claude_code_grove`, {
+                    headers: {
+                        ...A.headers,
+                        "User-Agent": Yi()
+                    }
+                }),
+                {
+                    grove_enabled: B,
+                    domain_excluded: G,
+                    notice_is_grace_period: Z,
+                    notice_reminder_frequency: Y
+                } = Q.data;
+            return {
+                grove_enabled: B,
+                domain_excluded: G ?? !1,
+                notice_is_grace_period: Z ?? !0,
+                notice_reminder_frequency: Y
+            }
+        } catch (A) {
+            return k(`Failed to fetch Grove notice config: ${A}`), null
+        }
+    })
+});

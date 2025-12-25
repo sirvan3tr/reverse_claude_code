@@ -1,0 +1,12 @@
+function ccA(A) {
+    try {
+        let Q = String(A),
+            B = process.platform === "win32" ? `powershell.exe -NoProfile -Command "(Get-CimInstance Win32_Process -Filter \\"ProcessId=${Q}\\").CommandLine"` : `ps -o command= -p ${Q}`,
+            G = xZ(B, {
+                timeout: 1000
+            });
+        return G ? G.trim() : null
+    } catch {
+        return null
+    }
+}

@@ -1,0 +1,3 @@
+class SdB {
+    constructor(...A) {}
+}

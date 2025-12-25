@@ -1,0 +1,1 @@
+var ttA, etA;

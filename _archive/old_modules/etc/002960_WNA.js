@@ -1,0 +1,3 @@
+function WNA() {
+    return !YW()
+}

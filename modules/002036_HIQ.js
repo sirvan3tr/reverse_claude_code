@@ -1,0 +1,10 @@
+var HIQ = "claude-code-20250219",
+    DIQ = "interleaved-thinking-2025-05-14",
+    IcA = "context-1m-2025-08-07",
+    WcA = "context-management-2025-06-27",
+    FIQ = "structured-outputs-2025-09-17",
+    gO1 = "web-search-2025-03-05",
+    KcA = "tool-examples-2025-10-29",
+    EIQ = "advanced-tool-use-2025-11-20",
+    zIQ = "tool-search-tool-2025-10-19",
+    uO1, CIQ;

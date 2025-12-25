@@ -1,0 +1,1 @@
+var jP, fPA, JL;

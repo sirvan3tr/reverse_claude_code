@@ -1,0 +1,3 @@
+function x55() {
+    return F0(process.env.CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING) && !F0(process.env.CLAUDE_CODE_DISABLE_FILE_CHECKPOINTING)
+}

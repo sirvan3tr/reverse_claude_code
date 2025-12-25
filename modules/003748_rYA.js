@@ -1,0 +1,3 @@
+function rYA() {
+    return hEB
+}

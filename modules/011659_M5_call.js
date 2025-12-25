@@ -1,0 +1,20 @@
+M5(JK9, {
+    getUserPromptSubmitHookBlockingMessage: () => Cw0,
+    getStopHookMessage: () => mF0,
+    getPreToolHookBlockingMessage: () => uF0,
+    getMatchingHooks: () => qM0,
+    executeUserPromptSubmitHooks: () => $w0,
+    executeSubagentStartHooks: () => $q0,
+    executeStopHooks: () => lF0,
+    executeStatusLineCommand: () => u$0,
+    executeSessionStartHooks: () => UJ0,
+    executeSessionEndHooks: () => YN0,
+    executePreToolHooks: () => dF0,
+    executePreCompactHooks: () => _H0,
+    executePostToolUseFailureHooks: () => cF0,
+    executePostToolHooks: () => pF0,
+    executePermissionRequestHooks: () => Iw0,
+    executeNotificationHooks: () => VH0,
+    executeFileSuggestionCommand: () => q$0,
+    createBaseHookInput: () => aF
+});

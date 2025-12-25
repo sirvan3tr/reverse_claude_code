@@ -1,0 +1,32 @@
+var xm2 = U((cnZ, Sm2) => {
+    Sm2.exports = {
+        $ref: cu2(),
+        allOf: iu2(),
+        anyOf: au2(),
+        $comment: ru2(),
+        const: tu2(),
+        contains: Am2(),
+        dependencies: Bm2(),
+        enum: Zm2(),
+        format: Jm2(),
+        if: Im2(),
+        items: Km2(),
+        maximum: NC0(),
+        minimum: NC0(),
+        maxItems: LC0(),
+        minItems: LC0(),
+        maxLength: OC0(),
+        minLength: OC0(),
+        maxProperties: MC0(),
+        minProperties: MC0(),
+        multipleOf: zm2(),
+        not: $m2(),
+        oneOf: wm2(),
+        pattern: Nm2(),
+        properties: Om2(),
+        propertyNames: Rm2(),
+        required: jm2(),
+        uniqueItems: Pm2(),
+        validate: wC0()
+    }
+});

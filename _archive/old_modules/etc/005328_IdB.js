@@ -1,0 +1,3 @@
+function IdB() {
+    return null
+}

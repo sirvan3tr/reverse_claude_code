@@ -1,0 +1,1 @@
+function nCB(A) {}

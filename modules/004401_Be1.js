@@ -1,0 +1,4 @@
+var Be1 = O(() => {
+    PxB = typeof window < "u" && typeof window.document < "u", SxB = typeof self === "object" && typeof(self === null || self === void 0 ? void 0 : self.importScripts) === "function" && (((tt1 = self.constructor) === null || tt1 === void 0 ? void 0 : tt1.name) === "DedicatedWorkerGlobalScope" || ((et1 = self.constructor) === null || et1 === void 0 ? void 0 : et1.name) === "ServiceWorkerGlobalScope" || ((Ae1 = self.constructor) === null || Ae1 === void 0 ? void 0 : Ae1.name) === "SharedWorkerGlobalScope"), xxB = typeof Deno < "u" && typeof Deno.version < "u" && typeof Deno.version.deno < "u", yxB = typeof Bun < "u" && typeof Bun.version < "u", HXA = typeof globalThis.process < "u" && Boolean(globalThis.process.version) && Boolean((Qe1 = globalThis.process.versions) === null || Qe1 === void 0 ? void 0 : Qe1.node), vxB = typeof navigator < "u" && (navigator === null || navigator === void 0 ? void 0 : navigator.product) === "ReactNative"
+});
+
