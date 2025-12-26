@@ -1,6 +1,6 @@
 {
   "sourceFile": "cli-prettify-original.js",
-  "generatedAt": "2025-12-25T12:15:17.319Z",
+  "generatedAt": "2025-12-25T23:42:22.092Z",
   "entryFunction": "ZV7",
   "files": [
     {
@@ -6035,7 +6035,7 @@
     },
     {
       "id": "000491_x9",
-      "path": "modules/000491_x9.js",
+      "path": "modules/telemetry/000491_x9.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "x9",
@@ -11959,7 +11959,7 @@
     },
     {
       "id": "000976_yp0",
-      "path": "modules/000976_yp0.js",
+      "path": "modules/vendor/000976_yp0.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "yp0",
@@ -12799,7 +12799,7 @@
     },
     {
       "id": "001046_Ui0",
-      "path": "modules/001046_Ui0.js",
+      "path": "modules/vendor/001046_Ui0.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "Ui0",
@@ -12991,7 +12991,7 @@
     },
     {
       "id": "001062_Qn0",
-      "path": "modules/001062_Qn0.js",
+      "path": "modules/vendor/001062_Qn0.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "Qn0",
@@ -13015,7 +13015,7 @@
     },
     {
       "id": "001064_Jn0",
-      "path": "modules/001064_Jn0.js",
+      "path": "modules/vendor/001064_Jn0.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "Jn0",
@@ -13231,7 +13231,7 @@
     },
     {
       "id": "001082_nn0",
-      "path": "modules/001082_nn0.js",
+      "path": "modules/vendor/001082_nn0.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "nn0",
@@ -13915,7 +13915,7 @@
     },
     {
       "id": "001139_Qr0",
-      "path": "modules/001139_Qr0.js",
+      "path": "modules/vendor/001139_Qr0.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "Qr0",
@@ -20656,7 +20656,7 @@
     },
     {
       "id": "001681_cY",
-      "path": "modules/001681_cY.js",
+      "path": "modules/auth/001681_cY.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "cY",
@@ -20708,7 +20708,7 @@
     },
     {
       "id": "001686_lD",
-      "path": "modules/001686_lD.js",
+      "path": "modules/core/001686_lD.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "lD",
@@ -20732,7 +20732,7 @@
     },
     {
       "id": "001688_SB4",
-      "path": "modules/001688_SB4.js",
+      "path": "modules/ide/001688_SB4.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "SB4",
@@ -22447,7 +22447,7 @@
     },
     {
       "id": "001830_RdA",
-      "path": "modules/001830_RdA.js",
+      "path": "modules/vendor/001830_RdA.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "RdA",
@@ -23359,7 +23359,7 @@
     },
     {
       "id": "001906_lL1",
-      "path": "modules/001906_lL1.js",
+      "path": "modules/vendor/001906_lL1.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "lL1",
@@ -23419,7 +23419,7 @@
     },
     {
       "id": "001911_LGQ",
-      "path": "modules/001911_LGQ.js",
+      "path": "modules/vendor/001911_LGQ.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "LGQ",
@@ -23791,7 +23791,7 @@
     },
     {
       "id": "001942_LYQ",
-      "path": "modules/001942_LYQ.js",
+      "path": "modules/vendor/001942_LYQ.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "LYQ",
@@ -24729,7 +24729,7 @@
     },
     {
       "id": "002018_kO1",
-      "path": "modules/002018_kO1.js",
+      "path": "modules/auth/002018_kO1.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "kO1",
@@ -24753,7 +24753,7 @@
     },
     {
       "id": "002020_bO1",
-      "path": "modules/002020_bO1.js",
+      "path": "modules/auth/002020_bO1.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "bO1",
@@ -24765,7 +24765,7 @@
     },
     {
       "id": "002021_GIQ",
-      "path": "modules/002021_GIQ.js",
+      "path": "modules/auth/002021_GIQ.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "GIQ",
@@ -24837,7 +24837,7 @@
     },
     {
       "id": "002027_hO1",
-      "path": "modules/002027_hO1.js",
+      "path": "modules/auth/002027_hO1.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "hO1",
@@ -26504,7 +26504,7 @@
     },
     {
       "id": "002164_NU",
-      "path": "modules/002164_NU.js",
+      "path": "modules/vendor/002164_NU.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "NU",
@@ -27212,7 +27212,7 @@
     },
     {
       "id": "002223_rD",
-      "path": "modules/002223_rD.js",
+      "path": "modules/vendor/002223_rD.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "rD",
@@ -29156,7 +29156,7 @@
     },
     {
       "id": "002385_Ef1",
-      "path": "modules/002385_Ef1.js",
+      "path": "modules/vendor/002385_Ef1.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "Ef1",
@@ -29168,7 +29168,7 @@
     },
     {
       "id": "002386_efQ",
-      "path": "modules/002386_efQ.js",
+      "path": "modules/vendor/002386_efQ.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "efQ",
@@ -36112,7 +36112,7 @@
     },
     {
       "id": "002956_jYB",
-      "path": "modules/002956_jYB.js",
+      "path": "modules/telemetry/002956_jYB.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "jYB",
@@ -39546,7 +39546,7 @@
     },
     {
       "id": "003228_AeA",
-      "path": "modules/003228_AeA.js",
+      "path": "modules/app/003228_AeA.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "AeA",
@@ -42244,7 +42244,7 @@
     },
     {
       "id": "003448_IDB",
-      "path": "modules/003448_IDB.js",
+      "path": "modules/vendor/003448_IDB.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "IDB",
@@ -44486,7 +44486,7 @@
     },
     {
       "id": "003631_O4",
-      "path": "modules/003631_O4.js",
+      "path": "modules/tools/003631_O4.js",
       "kind": "node",
       "nodeType": "VariableDeclaration",
       "label": "O4",
@@ -46395,7 +46395,7 @@
     },
     {
       "id": "003783_YzB",
-      "path": "modules/003783_YzB.js",
+      "path": "modules/prompts/003783_YzB.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "YzB",
@@ -46407,7 +46407,7 @@
     },
     {
       "id": "003784_VI",
-      "path": "modules/003784_VI.js",
+      "path": "modules/tools/003784_VI.js",
       "kind": "node",
       "nodeType": "VariableDeclaration",
       "label": "VI",
@@ -47488,7 +47488,7 @@
     },
     {
       "id": "003869_hn1",
-      "path": "modules/003869_hn1.js",
+      "path": "modules/vendor/003869_hn1.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "hn1",
@@ -47500,7 +47500,7 @@
     },
     {
       "id": "003870_qV",
-      "path": "modules/003870_qV.js",
+      "path": "modules/tools/003870_qV.js",
       "kind": "node",
       "nodeType": "VariableDeclaration",
       "label": "qV",
@@ -47513,7 +47513,7 @@
     },
     {
       "id": "003871_n3",
-      "path": "modules/003871_n3.js",
+      "path": "modules/tools/003871_n3.js",
       "kind": "node",
       "nodeType": "VariableDeclaration",
       "label": "n3",
@@ -47537,7 +47537,7 @@
     },
     {
       "id": "003873_OX",
-      "path": "modules/003873_OX.js",
+      "path": "modules/tools/003873_OX.js",
       "kind": "node",
       "nodeType": "VariableDeclaration",
       "label": "OX",
@@ -47586,7 +47586,7 @@
     },
     {
       "id": "003877_lM",
-      "path": "modules/003877_lM.js",
+      "path": "modules/tools/003877_lM.js",
       "kind": "node",
       "nodeType": "VariableDeclaration",
       "label": "lM",
@@ -47622,7 +47622,7 @@
     },
     {
       "id": "003880_iM",
-      "path": "modules/003880_iM.js",
+      "path": "modules/tools/003880_iM.js",
       "kind": "node",
       "nodeType": "VariableDeclaration",
       "label": "iM",
@@ -47709,7 +47709,7 @@
     },
     {
       "id": "003887_mn1",
-      "path": "modules/003887_mn1.js",
+      "path": "modules/prompts/003887_mn1.js",
       "kind": "node",
       "nodeType": "VariableDeclaration",
       "label": "mn1",
@@ -47938,7 +47938,7 @@
     },
     {
       "id": "003905_63",
-      "path": "modules/003905_63.js",
+      "path": "modules/agents/003905_63.js",
       "kind": "node",
       "nodeType": "VariableDeclaration",
       "label": "63",
@@ -47954,7 +47954,7 @@
     },
     {
       "id": "003906_in1",
-      "path": "modules/003906_in1.js",
+      "path": "modules/agents/003906_in1.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "in1",
@@ -48077,7 +48077,7 @@
     },
     {
       "id": "003916_D11",
-      "path": "modules/003916_D11.js",
+      "path": "modules/tools/003916_D11.js",
       "kind": "node",
       "nodeType": "VariableDeclaration",
       "label": "D11",
@@ -48333,7 +48333,7 @@
     },
     {
       "id": "003937_P0A",
-      "path": "modules/003937_P0A.js",
+      "path": "modules/tools/003937_P0A.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "P0A",
@@ -50313,7 +50313,7 @@
     },
     {
       "id": "004096_lNB",
-      "path": "modules/004096_lNB.js",
+      "path": "modules/vendor/004096_lNB.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "lNB",
@@ -51005,7 +51005,7 @@
     },
     {
       "id": "004151_YMB",
-      "path": "modules/004151_YMB.js",
+      "path": "modules/vendor/004151_YMB.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "YMB",
@@ -52121,7 +52121,7 @@
     },
     {
       "id": "004244_WSB",
-      "path": "modules/004244_WSB.js",
+      "path": "modules/vendor/004244_WSB.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "WSB",
@@ -59026,7 +59026,7 @@
     },
     {
       "id": "004800_OV",
-      "path": "modules/004800_OV.js",
+      "path": "modules/vendor/004800_OV.js",
       "kind": "node",
       "nodeType": "ClassDeclaration",
       "label": "OV",
@@ -64042,7 +64042,7 @@
     },
     {
       "id": "005215_oC",
-      "path": "modules/005215_oC.js",
+      "path": "modules/engine/005215_oC.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "oC",
@@ -66874,7 +66874,7 @@
     },
     {
       "id": "005444_S91",
-      "path": "modules/005444_S91.js",
+      "path": "modules/vendor/005444_S91.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "S91",
@@ -84897,7 +84897,7 @@
     },
     {
       "id": "006906_N72",
-      "path": "modules/006906_N72.js",
+      "path": "modules/vendor/006906_N72.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "N72",
@@ -86043,7 +86043,7 @@
     },
     {
       "id": "007001_YY2",
-      "path": "modules/007001_YY2.js",
+      "path": "modules/app/007001_YY2.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "YY2",
@@ -86079,7 +86079,7 @@
     },
     {
       "id": "007004_WX5",
-      "path": "modules/007004_WX5.js",
+      "path": "modules/app/007004_WX5.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "WX5",
@@ -86115,7 +86115,7 @@
     },
     {
       "id": "007007_hY0",
-      "path": "modules/007007_hY0.js",
+      "path": "modules/app/007007_hY0.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "hY0",
@@ -90647,7 +90647,7 @@
     },
     {
       "id": "007377_GC2",
-      "path": "modules/007377_GC2.js",
+      "path": "modules/vendor/007377_GC2.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "GC2",
@@ -90911,7 +90911,7 @@
     },
     {
       "id": "007399_v$2",
-      "path": "modules/007399_v$2.js",
+      "path": "modules/vendor/007399_v$2.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "v$2",
@@ -94410,7 +94410,7 @@
     },
     {
       "id": "007687_NL",
-      "path": "modules/007687_NL.js",
+      "path": "modules/vendor/007687_NL.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "NL",
@@ -95141,7 +95141,7 @@
     },
     {
       "id": "007748_zH0",
-      "path": "modules/007748_zH0.js",
+      "path": "modules/prompts/007748_zH0.js",
       "kind": "node",
       "nodeType": "VariableDeclaration",
       "label": "zH0",
@@ -95238,7 +95238,7 @@
     },
     {
       "id": "007756_Hx5",
-      "path": "modules/007756_Hx5.js",
+      "path": "modules/prompts/007756_Hx5.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "Hx5",
@@ -96198,7 +96198,7 @@
     },
     {
       "id": "007836_NJ1",
-      "path": "modules/007836_NJ1.js",
+      "path": "modules/engine/007836_NJ1.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "NJ1",
@@ -96917,7 +96917,7 @@
     },
     {
       "id": "007894_CT2",
-      "path": "modules/007894_CT2.js",
+      "path": "modules/engine/007894_CT2.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "CT2",
@@ -99245,7 +99245,7 @@
     },
     {
       "id": "008087_FF0",
-      "path": "modules/008087_FF0.js",
+      "path": "modules/agents/008087_FF0.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "FF0",
@@ -99269,7 +99269,7 @@
     },
     {
       "id": "008089_Py2",
-      "path": "modules/008089_Py2.js",
+      "path": "modules/agents/008089_Py2.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "Py2",
@@ -99294,7 +99294,7 @@
     },
     {
       "id": "008091_PHA",
-      "path": "modules/008091_PHA.js",
+      "path": "modules/agents/008091_PHA.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "PHA",
@@ -99319,7 +99319,7 @@
     },
     {
       "id": "008093_XX1",
-      "path": "modules/008093_XX1.js",
+      "path": "modules/agents/008093_XX1.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "XX1",
@@ -100628,7 +100628,7 @@
     },
     {
       "id": "008202_kg5",
-      "path": "modules/008202_kg5.js",
+      "path": "modules/prompts/008202_kg5.js",
       "kind": "node",
       "nodeType": "VariableDeclaration",
       "label": "kg5",
@@ -105150,7 +105150,7 @@
     },
     {
       "id": "008575_PI",
-      "path": "modules/008575_PI.js",
+      "path": "modules/tools/008575_PI.js",
       "kind": "node",
       "nodeType": "VariableDeclaration",
       "label": "PI",
@@ -112907,7 +112907,7 @@
     },
     {
       "id": "009216_kn2",
-      "path": "modules/009216_kn2.js",
+      "path": "modules/engine/009216_kn2.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "kn2",
@@ -116867,7 +116867,7 @@
     },
     {
       "id": "009543_f17",
-      "path": "modules/009543_f17.js",
+      "path": "modules/utils/009543_f17.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "f17",
@@ -117354,7 +117354,7 @@
     },
     {
       "id": "009583_o17",
-      "path": "modules/009583_o17.js",
+      "path": "modules/app/009583_o17.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "o17",
@@ -119162,7 +119162,7 @@
     },
     {
       "id": "009732_Pw0",
-      "path": "modules/009732_Pw0.js",
+      "path": "modules/mcp/009732_Pw0.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "Pw0",
@@ -125286,7 +125286,7 @@
     },
     {
       "id": "010239_99",
-      "path": "modules/010239_99.js",
+      "path": "modules/agents/010239_99.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "99",
@@ -125454,7 +125454,7 @@
     },
     {
       "id": "010253_v99",
-      "path": "modules/010253_v99.js",
+      "path": "modules/agents/010253_v99.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "v99",
@@ -125466,7 +125466,7 @@
     },
     {
       "id": "010254_wq0",
-      "path": "modules/010254_wq0.js",
+      "path": "modules/agents/010254_wq0.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "wq0",
@@ -125864,7 +125864,7 @@
     },
     {
       "id": "010286_ASA",
-      "path": "modules/010286_ASA.js",
+      "path": "modules/tools/010286_ASA.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "ASA",
@@ -126198,7 +126198,7 @@
     },
     {
       "id": "010313_xq0",
-      "path": "modules/010313_xq0.js",
+      "path": "modules/tools/010313_xq0.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "xq0",
@@ -128017,7 +128017,7 @@
     },
     {
       "id": "010463_n69",
-      "path": "modules/010463_n69.js",
+      "path": "modules/prompts/010463_n69.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "n69",
@@ -128043,7 +128043,7 @@
     },
     {
       "id": "010465_yb",
-      "path": "modules/010465_yb.js",
+      "path": "modules/prompts/010465_yb.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "yb",
@@ -128773,7 +128773,7 @@
     },
     {
       "id": "010526_X97",
-      "path": "modules/010526_X97.js",
+      "path": "modules/engine/010526_X97.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "X97",
@@ -129094,7 +129094,7 @@
     },
     {
       "id": "010552_G89",
-      "path": "modules/010552_G89.js",
+      "path": "modules/prompts/010552_G89.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "G89",
@@ -131005,7 +131005,7 @@
     },
     {
       "id": "010708_$39",
-      "path": "modules/010708_$39.js",
+      "path": "modules/app/010708_$39.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "$39",
@@ -131137,7 +131137,7 @@
     },
     {
       "id": "010719_N47",
-      "path": "modules/010719_N47.js",
+      "path": "modules/app/010719_N47.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "N47",
@@ -131188,7 +131188,7 @@
     },
     {
       "id": "010723_M39",
-      "path": "modules/010723_M39.js",
+      "path": "modules/app/010723_M39.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "M39",
@@ -131561,7 +131561,7 @@
     },
     {
       "id": "010754_47",
-      "path": "modules/010754_47.js",
+      "path": "modules/agents/010754_47.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "47",
@@ -131631,7 +131631,7 @@
     },
     {
       "id": "010760_FH1",
-      "path": "modules/010760_FH1.js",
+      "path": "modules/app/010760_FH1.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "FH1",
@@ -132906,7 +132906,7 @@
     },
     {
       "id": "010866_t47",
-      "path": "modules/010866_t47.js",
+      "path": "modules/app/010866_t47.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "t47",
@@ -134161,7 +134161,7 @@
     },
     {
       "id": "010969_MZ9",
-      "path": "modules/010969_MZ9.js",
+      "path": "modules/prompts/010969_MZ9.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "MZ9",
@@ -134638,7 +134638,7 @@
     },
     {
       "id": "011007_lZ9",
-      "path": "modules/011007_lZ9.js",
+      "path": "modules/prompts/011007_lZ9.js",
       "kind": "node",
       "nodeType": "VariableDeclaration",
       "label": "lZ9",
@@ -134739,7 +134739,7 @@
     },
     {
       "id": "011015_aL0",
-      "path": "modules/011015_aL0.js",
+      "path": "modules/prompts/011015_aL0.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "aL0",
@@ -135130,7 +135130,7 @@
     },
     {
       "id": "011047_g77",
-      "path": "modules/011047_g77.js",
+      "path": "modules/prompts/011047_g77.js",
       "kind": "node",
       "nodeType": "VariableDeclaration",
       "label": "g77",
@@ -136274,7 +136274,7 @@
     },
     {
       "id": "011141_HO0",
-      "path": "modules/011141_HO0.js",
+      "path": "modules/agents/011141_HO0.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "HO0",
@@ -136286,7 +136286,7 @@
     },
     {
       "id": "011142_dH1",
-      "path": "modules/011142_dH1.js",
+      "path": "modules/agents/011142_dH1.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "dH1",
@@ -136298,7 +136298,7 @@
     },
     {
       "id": "011143_RJ9",
-      "path": "modules/011143_RJ9.js",
+      "path": "modules/agents/011143_RJ9.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "RJ9",
@@ -136310,7 +136310,7 @@
     },
     {
       "id": "011144_J9",
-      "path": "modules/011144_J9.js",
+      "path": "modules/agents/011144_J9.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "J9",
@@ -136334,7 +136334,7 @@
     },
     {
       "id": "011146_DO0",
-      "path": "modules/011146_DO0.js",
+      "path": "modules/agents/011146_DO0.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "DO0",
@@ -136346,7 +136346,7 @@
     },
     {
       "id": "011147_jJ9",
-      "path": "modules/011147_jJ9.js",
+      "path": "modules/agents/011147_jJ9.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "jJ9",
@@ -136442,7 +136442,7 @@
     },
     {
       "id": "011155_PJ9",
-      "path": "modules/011155_PJ9.js",
+      "path": "modules/app/011155_PJ9.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "PJ9",
@@ -136743,7 +136743,7 @@
     },
     {
       "id": "011180_gJ9",
-      "path": "modules/011180_gJ9.js",
+      "path": "modules/app/011180_gJ9.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "gJ9",
@@ -136791,7 +136791,7 @@
     },
     {
       "id": "011184_mJ9",
-      "path": "modules/011184_mJ9.js",
+      "path": "modules/agents/011184_mJ9.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "mJ9",
@@ -136815,7 +136815,7 @@
     },
     {
       "id": "011186_dJ9",
-      "path": "modules/011186_dJ9.js",
+      "path": "modules/app/011186_dJ9.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "dJ9",
@@ -136851,7 +136851,7 @@
     },
     {
       "id": "011189_cJ9",
-      "path": "modules/011189_cJ9.js",
+      "path": "modules/app/011189_cJ9.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "cJ9",
@@ -137117,7 +137117,7 @@
     },
     {
       "id": "011211_eJ9",
-      "path": "modules/011211_eJ9.js",
+      "path": "modules/app/011211_eJ9.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "eJ9",
@@ -137153,7 +137153,7 @@
     },
     {
       "id": "011214_QX9",
-      "path": "modules/011214_QX9.js",
+      "path": "modules/app/011214_QX9.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "QX9",
@@ -137189,7 +137189,7 @@
     },
     {
       "id": "011217_GX9",
-      "path": "modules/011217_GX9.js",
+      "path": "modules/app/011217_GX9.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "GX9",
@@ -137261,7 +137261,7 @@
     },
     {
       "id": "011223_XX9",
-      "path": "modules/011223_XX9.js",
+      "path": "modules/app/011223_XX9.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "XX9",
@@ -137298,7 +137298,7 @@
     },
     {
       "id": "011226_WX9",
-      "path": "modules/011226_WX9.js",
+      "path": "modules/app/011226_WX9.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "WX9",
@@ -137370,7 +137370,7 @@
     },
     {
       "id": "011232_HX9",
-      "path": "modules/011232_HX9.js",
+      "path": "modules/app/011232_HX9.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "HX9",
@@ -140793,7 +140793,7 @@
     },
     {
       "id": "011514_TW9",
-      "path": "modules/011514_TW9.js",
+      "path": "modules/prompts/011514_TW9.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "TW9",
@@ -140853,7 +140853,7 @@
     },
     {
       "id": "011519_yY7",
-      "path": "modules/011519_yY7.js",
+      "path": "modules/engine/011519_yY7.js",
       "kind": "node",
       "nodeType": "VariableDeclaration",
       "label": "yY7",
@@ -142034,7 +142034,7 @@
     },
     {
       "id": "011616_x0",
-      "path": "modules/011616_x0.js",
+      "path": "modules/app/011616_x0.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "x0",
@@ -142482,7 +142482,7 @@
     },
     {
       "id": "011653_sW9",
-      "path": "modules/011653_sW9.js",
+      "path": "modules/engine/011653_sW9.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "sW9",
@@ -142516,7 +142516,7 @@
     },
     {
       "id": "011656_AK9",
-      "path": "modules/011656_AK9.js",
+      "path": "modules/engine/011656_AK9.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "AK9",
@@ -142714,7 +142714,7 @@
     },
     {
       "id": "011673_ms",
-      "path": "modules/011673_ms.js",
+      "path": "modules/exec/011673_ms.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "ms",
@@ -143140,7 +143140,7 @@
     },
     {
       "id": "011709_IDA",
-      "path": "modules/011709_IDA.js",
+      "path": "modules/core/011709_IDA.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "IDA",
@@ -143372,7 +143372,7 @@
     },
     {
       "id": "011729_d0",
-      "path": "modules/011729_d0.js",
+      "path": "modules/core/011729_d0.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "d0",
@@ -143420,7 +143420,7 @@
     },
     {
       "id": "011733_b1",
-      "path": "modules/011733_b1.js",
+      "path": "modules/core/011733_b1.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "b1",
@@ -146469,7 +146469,7 @@
     },
     {
       "id": "011986_HW7",
-      "path": "modules/011986_HW7.js",
+      "path": "modules/agents/011986_HW7.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "HW7",
@@ -146593,7 +146593,7 @@
     },
     {
       "id": "011996_rV9",
-      "path": "modules/011996_rV9.js",
+      "path": "modules/engine/011996_rV9.js",
       "kind": "module",
       "nodeType": "VariableDeclaration",
       "label": "rV9",
@@ -149366,7 +149366,7 @@
     },
     {
       "id": "012227_EF9",
-      "path": "modules/012227_EF9.js",
+      "path": "modules/agents/012227_EF9.js",
       "kind": "node",
       "nodeType": "FunctionDeclaration",
       "label": "EF9",

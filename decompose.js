@@ -22,9 +22,11 @@ const BUCKETS = new Set([
     'exec',
     'mcp',
     'ide',
+    'auth',
     'telemetry',
     'utils',
     'prompts',
+    'agents',
     'plugins',
     'vendor'
 ]);
